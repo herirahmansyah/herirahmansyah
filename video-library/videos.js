@@ -106,6 +106,14 @@
       description: 'Video promosi tas Tote Bag Kupu dari Almubarak Jaya Fashion.',
       video: 'Tote-Bag-Kupu.mp4',
       thumbnail: 'totebag.jpeg'
+    },
+    {
+      id: 'opak-opak',
+      title: 'Opak-Opak Sripik Singkong',
+      category: 'Produk',
+      description: 'Video promosi Opak-Opak Sripik Singkong dari Jeger Buana Lombok yang tersedia di Bang Heri Store.',
+      video: 'opak-opak.mp4',
+      thumbnail: 'opak-opak-sripik-singkong.jpg'
     }
   ]);
 
