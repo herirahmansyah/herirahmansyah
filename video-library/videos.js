@@ -13,11 +13,11 @@
   const VIDEOS = Object.freeze([
     {
       id: 'rekrut-kandidat-hemat-waktu',
-      title: 'Rekrut Kandidat Lebih Hemat Waktu',
+      title: 'Rekrut Pintar — Rekrut Cerdas Tanpa Ribet',
       category: 'Rekrutmen',
-      description: 'Solusi untuk membantu mempercepat proses rekrutmen kandidat.',
-      video: 'rekrut_kandidat_hemat_waktu.mp4',
-      thumbnail: 'rekrutpintar_bangheri.png'
+      description: 'Rekrut Pintar membantu memberi skor kandidat dengan AI, menyortir pelamar yang paling relevan, dan menghemat waktu proses rekrutmen.',
+      video: 'rekrut_pintar_rekrut_hemat_waktu.mp4',
+      thumbnail: 'rekrut_pintar_rekrut_hemat_waktu.png'
     },
     {
       id: 'rekrut-kandidat-pintar',
