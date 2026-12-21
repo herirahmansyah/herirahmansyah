@@ -114,6 +114,14 @@
       description: 'Video promosi Opak-Opak Sripik Singkong dari Jeger Buana Lombok yang tersedia di Bang Heri Store.',
       video: 'opak-opak.mp4',
       thumbnail: 'opak-opak-sripik-singkong.jpg'
+    },
+    {
+      id: 'terasi-enak-khas-lombok',
+      title: 'Terasi Enak Khas Lombok',
+      category: 'Produk',
+      description: 'Video promosi Terasi Enak Khas Lombok yang tersedia di Bang Heri Store.',
+      video: 'terasi-enak-khas-lombok.mp4',
+      thumbnail: 'terasi-enak-khas-lombok.jpeg'
     }
   ]);
 
