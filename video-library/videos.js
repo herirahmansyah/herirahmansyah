@@ -90,6 +90,14 @@
       description: 'Video promosi jajanan khas Sakra.',
       video: 'temerodok_jajanan_khas_sakra.mp4',
       thumbnail: 'temerodok_jajanan_khas_sakra.jpeg'
+    },
+    {
+      id: 'cardigan',
+      title: 'Cardigan — Al Mubarak Jaya Fashion',
+      category: 'Produk',
+      description: 'Video promosi cardigan hitam bermotif pita dari Al Mubarak Jaya Fashion.',
+      video: 'Cardigan.mp4',
+      thumbnail: 'cardigan.jpeg'
     }
   ]);
 
