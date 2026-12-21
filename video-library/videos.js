@@ -98,6 +98,14 @@
       description: 'Video promosi cardigan hitam bermotif pita dari Al Mubarak Jaya Fashion.',
       video: 'Cardigan.mp4',
       thumbnail: 'cardigan.jpeg'
+    },
+    {
+      id: 'tote-bag-kupu',
+      title: 'Tote Bag Kupu',
+      category: 'Produk',
+      description: 'Video promosi tas Tote Bag Kupu dari Almubarak Jaya Fashion.',
+      video: 'Tote-Bag-Kupu.mp4',
+      thumbnail: 'totebag.jpeg'
     }
   ]);
 
