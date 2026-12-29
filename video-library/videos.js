@@ -122,6 +122,14 @@
       description: 'Video promosi Terasi Enak Khas Lombok yang tersedia di Bang Heri Store.',
       video: 'terasi-enak-khas-lombok.mp4',
       thumbnail: 'terasi-enak-khas-lombok.jpeg'
+    },
+    {
+      id: 'rekrut-pintar-bangheri',
+      title: 'Rekrut Pintar — Versi Alternatif',
+      category: 'Rekrutmen',
+      description: 'Alternatif pendekatan rekrutmen menggunakan AI untuk memberi skor kandidat dan menyortir pelamar.',
+      video: 'rekrutpintar_bangheri.mp4',
+      thumbnail: 'rekrutpintar_bangheri.png'
     }
   ]);
 
